@@ -242,7 +242,12 @@ main {
   transform: translateY(-2px);
   box-shadow: 0 4px 10px rgba(37, 99, 235, 0.35);
 }
-
+.botoes-projeto {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
 .btn:active,
 .btn-proj:active {
   transform: translateY(0);
