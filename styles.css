@@ -242,6 +242,18 @@ main {
   transform: translateY(-2px);
   box-shadow: 0 4px 10px rgba(37, 99, 235, 0.35);
 }
+
+.btn-proj.btn-github {
+  background-color: transparent;
+  border: 1px solid #0d47a1;
+  color: #60a5fa;
+}
+
+.btn-proj.btn-github:hover {
+  background-color: #0d47a1;
+  color: #fff;
+}
+
 .botoes-projeto {
   display: flex;
   align-items: center;
