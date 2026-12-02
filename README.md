@@ -6,7 +6,7 @@ Este projeto apresenta um pouco da minha trajetória, conhecimentos e projetos d
 
 ## 🧑‍💻 Sobre mim
 
-Sou **Desenvolvedor Full Stack em formação**, graduado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal Farroupilha (IFFar).
+Sou **Desenvolvedor Full Stack**, graduado em Análise e Desenvolvimento de Sistemas pelo Instituto Federal Farroupilha (IFFar).
 
 Concluí o curso **Dev Full Stack + IA**, da **+praTI**, e venho aprimorando meus conhecimentos por meio de estudos contínuos e projetos práticos.
 
