@@ -634,7 +634,7 @@ footer p {
   }
 
   .projetos-titulo {
-    margin-top: 1.6rem;
+    margin-top: 1.4rem;
     margin-bottom: 2rem;
   }
 
@@ -682,6 +682,9 @@ footer p {
     font-size: 0.95rem;
   }
 
+   .lg {
+      margin-top: 2rem;
+   }
 
   .btn,
   .btn-proj {
