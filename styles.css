@@ -531,6 +531,10 @@ body.tema-claro .lista-tecnologias span {
   text-decoration: underline;
 }
 
+ .lg {
+      margin-top: 1.4rem;
+   }
+
 .barra-contato {
   color: var(--destaque);
   font-weight: 700;
