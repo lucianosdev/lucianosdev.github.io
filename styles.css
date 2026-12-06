@@ -634,6 +634,7 @@ footer p {
   }
 
   .projetos-titulo {
+    margin-top: 2rem;
     margin-bottom: 2rem;
   }
 
@@ -658,6 +659,10 @@ footer p {
     padding: 4rem 1rem;
   }
 
+   .sobre-titulo {
+      margin-top: 2rem;
+   }
+   
   .sobre-titulo,
   .contatos-titulo {
     margin-bottom: 2rem;
